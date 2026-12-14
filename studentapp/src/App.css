@@ -1,0 +1,318 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #f3f6fc;
+  color: #1e293b;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 30px 6%;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 22px 30px;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+  margin-bottom: 35px;
+}
+
+.header h1 {
+  font-size: 25px;
+  font-weight: 800;
+  color: #243b70;
+}
+
+.header p {
+  color: #718096;
+  margin-top: 6px;
+  font-size: 14px;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  transition: 0.25s;
+}
+
+.home-btn {
+  background: #243b70;
+  color: white;
+  padding: 11px 25px;
+  border-radius: 9px;
+  font-weight: 600;
+}
+
+.home-layout {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 30px;
+  max-width: 1150px;
+  margin: auto;
+}
+
+.welcome-card,
+.students-panel,
+.enroll-container {
+  background: white;
+  padding: 35px;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+}
+
+.tag {
+  display: inline-block;
+  background: #e8efff;
+  color: #3157a4;
+  padding: 8px 15px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.welcome-card h2,
+.form-heading h2 {
+  font-size: 27px;
+  margin: 20px 0 12px;
+  color: #243b70;
+}
+
+.welcome-card > p,
+.form-heading p {
+  color: #718096;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+.home-fields {
+  margin-top: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+label {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 9px;
+  color: #334155;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #dce3ee;
+  border-radius: 9px;
+  font-family: inherit;
+  font-size: 14px;
+  color: #334155;
+  background: white;
+  outline: none;
+  margin-bottom: 20px;
+}
+
+input::placeholder {
+  color: #94a3b8;
+  opacity: 1;
+}
+
+input:focus,
+select:focus {
+  border-color: #5278d5;
+  box-shadow: 0 0 0 3px rgba(82,120,213,0.12);
+}
+
+input[readonly] {
+  background: #eef2f8;
+  color: #475569;
+}
+
+.enroll-btn,
+.submit-btn {
+  background: #3157a4;
+  color: white;
+  padding: 14px 22px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 700;
+  margin-top: 8px;
+}
+
+.home-btn:hover,
+.enroll-btn:hover,
+.submit-btn:hover {
+  background: #172c59;
+  transform: translateY(-2px);
+}
+
+.students-panel h2 {
+  color: #243b70;
+  font-size: 22px;
+}
+
+.total {
+  color: #5278d5;
+  font-weight: 700;
+  margin: 15px 0 25px;
+  font-size: 14px;
+}
+
+.empty {
+  background: #f5f7fb;
+  padding: 35px 15px;
+  text-align: center;
+  border-radius: 12px;
+  border: 1px dashed #cbd5e1;
+}
+
+.empty p {
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.empty span {
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.student-card {
+  padding: 18px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+.student-card h3 {
+  color: #243b70;
+  margin-bottom: 10px;
+}
+
+.student-card p {
+  font-size: 13px;
+  color: #64748b;
+  margin-top: 6px;
+}
+
+.enroll-container {
+  max-width: 850px;
+  margin: 25px auto;
+  padding: 40px;
+}
+
+.form-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.form-heading h2 {
+  margin-top: 18px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px 25px;
+}
+
+.field input,
+.field select {
+  margin-top: 0;
+}
+
+.submit-btn {
+  width: 100%;
+  margin-top: 15px;
+  padding: 15px;
+}
+
+.success-message {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: #dcfce7;
+  color: #166534;
+  border: 1px solid #86efac;
+  padding: 17px;
+  border-radius: 12px;
+  margin-top: 20px;
+  font-weight: 700;
+  font-size: 14px;
+  animation: fadeIn 0.4s ease;
+}
+
+.success-message span {
+  background: #16a34a;
+  color: white;
+  width: 27px;
+  height: 27px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.back-btn {
+  display: block;
+  margin: 22px auto 0;
+  background: transparent;
+  color: #3157a4;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.back-btn:hover {
+  color: #172c59;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 750px) {
+  .home-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .header {
+    padding: 18px;
+  }
+
+  .header h1 {
+    font-size: 19px;
+  }
+
+  .welcome-card,
+  .students-panel,
+  .enroll-container {
+    padding: 22px;
+  }
+}

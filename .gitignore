@@ -1,0 +1,23 @@
+
+# Frontend
+studentapp/node_modules/
+studentapp/dist/
+studentapp/.env
+studentapp/.env.*
+
+# Backend
+student-management-backend/target/
+student-management-backend/.env
+student-management-backend/.env.*
+
+# Java generated files
+*.class
+*.log
+
+# IDE files
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
